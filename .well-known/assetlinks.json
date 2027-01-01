@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.abyo.jellydoku",
+      "sha256_cert_fingerprints": [
+        "44:C1:0A:41:78:0F:08:E6:4D:90:E8:7E:7D:39:A6:34:88:5D:85:5E:8E:2C:DE:3D:98:30:71:BD:74:67:48:C3",
+        "80:E7:44:75:FD:C6:23:6A:9E:DC:74:1D:87:14:CC:4F:0E:C1:17:A4:41:59:FC:29:64:CD:3B:3C:50:D6:25:64",
+        "91:9A:26:34:C3:71:9E:3D:03:F5:31:1E:33:8A:DC:19:9E:0F:1D:9D:9E:1A:61:F5:A2:69:66:DC:59:92:7C:35",
+        "72:FD:6F:BF:EC:13:42:7A:7C:C3:84:05:91:C8:B2:FC:8E:2A:D8:B4:28:53:1D:A6:94:22:4E:67:21:64:16:7F"
+      ]
+    }
+  }
+]
